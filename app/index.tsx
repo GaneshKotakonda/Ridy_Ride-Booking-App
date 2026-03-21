@@ -1,10 +1,10 @@
-import LoginScreen from "@/src/screens/LoginScreen";
 import { StyleSheet, View } from "react-native";
+import HomeScreen from "../src/screens/HomeScreen";
 
 export default function Index() {
   return (
     <View style={styles.container}>
-      <LoginScreen></LoginScreen>
+      <HomeScreen></HomeScreen>
     </View>
   );
 }
